@@ -1,0 +1,11 @@
+{
+  "engine_sha256": "d7323b39461400d8450012cd25a92495edd2bf6bd505a3a2cc60028a8fc2858d",
+  "latest_signal_asof": "2026-12-23",
+  "latest_us_reference_open": "2026-12-24T14:30:00Z",
+  "model_id": "PROD-S",
+  "nav_head_hash": "35c554914e2507021afc29357003d7699af3eb3f316c61a6ad51cfe0b89df44c",
+  "nav_rows": 1,
+  "signal_rows": 1,
+  "signals_head_hash": "3c0b21fcb2b0fcddc1063b03818da6a14c83c9d9959a08a0952c13069f314cc9",
+  "stamped_at_utc": "2026-12-24T10:01:36Z"
+}

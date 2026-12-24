@@ -1,0 +1,5 @@
+proofs/** binary
+data/*.csv text eol=lf
+data/*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf

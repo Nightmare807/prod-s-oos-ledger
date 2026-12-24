@@ -1,0 +1,9 @@
+{
+  "asset_class": "US_ETF_ONLY_1X_ZERO_LEVERAGE",
+  "engine_sha256": "d7323b39461400d8450012cd25a92495edd2bf6bd505a3a2cc60028a8fc2858d",
+  "format": "sha256-sorted-json-ascii-v1",
+  "frozen_at_utc": "2026-12-24T10:01:36Z",
+  "genesis": "2026-12-23",
+  "model_id": "PROD-S",
+  "version": 1
+}
